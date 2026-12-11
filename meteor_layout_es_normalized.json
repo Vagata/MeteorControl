@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "device": "258A:019D:1004",
+  "product": "StarTec MKGP98 Keyboard",
+  "slot_count": 126,
+  "index_base": 0,
+  "current_slot": 125,
+  "slots": {
+    "0": {
+      "status": "mapped",
+      "key": "Esc"
+    },
+    "1": {
+      "status": "mapped",
+      "key": "º"
+    },
+    "2": {
+      "status": "mapped",
+      "key": "Tab"
+    },
+    "3": {
+      "status": "mapped",
+      "key": "Bloq Mayús"
+    },
+    "4": {
+      "status": "mapped",
+      "key": "Shift izq"
+    },
+    "5": {
+      "status": "mapped",
+      "key": "Ctrl izq"
+    },
+    "6": {
+      "status": "mapped",
+      "key": "F1"
+    },
+    "7": {
+      "status": "mapped",
+      "key": "1"
+    },
+    "8": {
+      "status": "mapped",
+      "key": "Q"
+    },
+    "9": {
+      "status": "mapped",
+      "key": "A"
+    },
+    "10": {
+      "status": "mapped",
+      "key": "<"
+    },
+    "11": {
+      "status": "mapped",
+      "key": "Win izq"
+    },
+    "12": {
+      "status": "mapped",
+      "key": "F2"
+    },
+    "13": {
+      "status": "mapped",
+      "key": "2"
+    },
+    "14": {
+      "status": "mapped",
+      "key": "W"
+    },
+    "15": {
+      "status": "mapped",
+      "key": "S"
+    },
+    "16": {
+      "status": "mapped",
+      "key": "Z"
+    },
+    "17": {
+      "status": "mapped",
+      "key": "Alt"
+    },
+    "18": {
+      "status": "mapped",
+      "key": "F3"
+    },
+    "19": {
+      "status": "mapped",
+      "key": "3"
+    },
+    "20": {
+      "status": "mapped",
+      "key": "E"
+    },
+    "21": {
+      "status": "mapped",
+      "key": "D"
+    },
+    "22": {
+      "status": "mapped",
+      "key": "X"
+    },
+    "23": {
+      "status": "empty"
+    },
+    "24": {
+      "status": "mapped",
+      "key": "F4"
+    },
+    "25": {
+      "status": "mapped",
+      "key": "4"
+    },
+    "26": {
+      "status": "mapped",
+      "key": "R"
+    },
+    "27": {
+      "status": "mapped",
+      "key": "F"
+    },
+    "28": {
+      "status": "mapped",
+      "key": "C"
+    },
+    "29": {
+      "status": "empty"
+    },
+    "30": {
+      "status": "mapped",
+      "key": "F5"
+    },
+    "31": {
+      "status": "mapped",
+      "key": "5"
+    },
+    "32": {
+      "status": "mapped",
+      "key": "T"
+    },
+    "33": {
+      "status": "mapped",
+      "key": "G"
+    },
+    "34": {
+      "status": "mapped",
+      "key": "V"
+    },
+    "35": {
+      "status": "mapped",
+      "key": "Espacio"
+    },
+    "36": {
+      "status": "mapped",
+      "key": "F6"
+    },
+    "37": {
+      "status": "mapped",
+      "key": "6"
+    },
+    "38": {
+      "status": "mapped",
+      "key": "Y"
+    },
+    "39": {
+      "status": "mapped",
+      "key": "H"
+    },
+    "40": {
+      "status": "mapped",
+      "key": "B"
+    },
+    "41": {
+      "status": "empty"
+    },
+    "42": {
+      "status": "mapped",
+      "key": "F7"
+    },
+    "43": {
+      "status": "mapped",
+      "key": "7"
+    },
+    "44": {
+      "status": "mapped",
+      "key": "U"
+    },
+    "45": {
+      "status": "mapped",
+      "key": "J"
+    },
+    "46": {
+      "status": "mapped",
+      "key": "N"
+    },
+    "47": {
+      "status": "empty"
+    },
+    "48": {
+      "status": "mapped",
+      "key": "F8"
+    },
+    "49": {
+      "status": "mapped",
+      "key": "8"
+    },
+    "50": {
+      "status": "mapped",
+      "key": "I"
+    },
+    "51": {
+      "status": "mapped",
+      "key": "K"
+    },
+    "52": {
+      "status": "mapped",
+      "key": "M"
+    },
+    "53": {
+      "status": "mapped",
+      "key": "AltGr"
+    },
+    "54": {
+      "status": "mapped",
+      "key": "F9"
+    },
+    "55": {
+      "status": "mapped",
+      "key": "9"
+    },
+    "56": {
+      "status": "mapped",
+      "key": "O"
+    },
+    "57": {
+      "status": "mapped",
+      "key": "L"
+    },
+    "58": {
+      "status": "mapped",
+      "key": ","
+    },
+    "59": {
+      "status": "mapped",
+      "key": "Fn"
+    },
+    "60": {
+      "status": "mapped",
+      "key": "F10"
+    },
+    "61": {
+      "status": "mapped",
+      "key": "0"
+    },
+    "62": {
+      "status": "mapped",
+      "key": "P"
+    },
+    "63": {
+      "status": "mapped",
+      "key": "Ñ"
+    },
+    "64": {
+      "status": "mapped",
+      "key": "."
+    },
+    "65": {
+      "status": "mapped",
+      "key": "Ctrl der"
+    },
+    "66": {
+      "status": "mapped",
+      "key": "F11"
+    },
+    "67": {
+      "status": "mapped",
+      "key": "'"
+    },
+    "68": {
+      "status": "mapped",
+      "key": "`"
+    },
+    "69": {
+      "status": "mapped",
+      "key": "´"
+    },
+    "70": {
+      "status": "mapped",
+      "key": "-"
+    },
+    "71": {
+      "status": "empty"
+    },
+    "72": {
+      "status": "mapped",
+      "key": "F12"
+    },
+    "73": {
+      "status": "mapped",
+      "key": "¡"
+    },
+    "74": {
+      "status": "mapped",
+      "key": "+"
+    },
+    "75": {
+      "status": "mapped",
+      "key": "Ç"
+    },
+    "76": {
+      "status": "empty"
+    },
+    "77": {
+      "status": "empty"
+    },
+    "78": {
+      "status": "mapped",
+      "key": "Supr"
+    },
+    "79": {
+      "status": "mapped",
+      "key": "Retroceso"
+    },
+    "80": {
+      "status": "empty"
+    },
+    "81": {
+      "status": "mapped",
+      "key": "Intro"
+    },
+    "82": {
+      "status": "mapped",
+      "key": "Shift der"
+    },
+    "83": {
+      "status": "mapped",
+      "key": "Flecha izquierda"
+    },
+    "84": {
+      "status": "empty"
+    },
+    "85": {
+      "status": "empty"
+    },
+    "86": {
+      "status": "empty"
+    },
+    "87": {
+      "status": "empty"
+    },
+    "88": {
+      "status": "mapped",
+      "key": "Flecha arriba"
+    },
+    "89": {
+      "status": "mapped",
+      "key": "Flecha abajo"
+    },
+    "90": {
+      "status": "mapped",
+      "key": "Insert"
+    },
+    "91": {
+      "status": "mapped",
+      "key": "Num Lock"
+    },
+    "92": {
+      "status": "mapped",
+      "key": "Numpad 7"
+    },
+    "93": {
+      "status": "mapped",
+      "key": "Numpad 4"
+    },
+    "94": {
+      "status": "mapped",
+      "key": "Numpad 1"
+    },
+    "95": {
+      "status": "mapped",
+      "key": "Flecha derecha"
+    },
+    "96": {
+      "status": "mapped",
+      "key": "Fin"
+    },
+    "97": {
+      "status": "mapped",
+      "key": "Numpad /"
+    },
+    "98": {
+      "status": "mapped",
+      "key": "Numpad 8"
+    },
+    "99": {
+      "status": "mapped",
+      "key": "Numpad 5"
+    },
+    "100": {
+      "status": "mapped",
+      "key": "Numpad 2"
+    },
+    "101": {
+      "status": "mapped",
+      "key": "Numpad 0"
+    },
+    "102": {
+      "status": "empty"
+    },
+    "103": {
+      "status": "mapped",
+      "key": "Numpad *"
+    },
+    "104": {
+      "status": "mapped",
+      "key": "Numpad 9"
+    },
+    "105": {
+      "status": "mapped",
+      "key": "Numpad 6"
+    },
+    "106": {
+      "status": "mapped",
+      "key": "Numpad 3"
+    },
+    "107": {
+      "status": "mapped",
+      "key": "Numpad ."
+    },
+    "108": {
+      "status": "empty"
+    },
+    "109": {
+      "status": "mapped",
+      "key": "Numpad -"
+    },
+    "110": {
+      "status": "mapped",
+      "key": "Numpad +"
+    },
+    "111": {
+      "status": "empty"
+    },
+    "112": {
+      "status": "mapped",
+      "key": "Numpad Enter"
+    },
+    "113": {
+      "status": "empty"
+    },
+    "114": {
+      "status": "empty"
+    },
+    "115": {
+      "status": "empty"
+    },
+    "116": {
+      "status": "empty"
+    },
+    "117": {
+      "status": "empty"
+    },
+    "118": {
+      "status": "empty"
+    },
+    "119": {
+      "status": "empty"
+    },
+    "120": {
+      "status": "empty"
+    },
+    "121": {
+      "status": "empty"
+    },
+    "122": {
+      "status": "empty"
+    },
+    "123": {
+      "status": "empty"
+    },
+    "124": {
+      "status": "empty"
+    },
+    "125": {
+      "status": "empty"
+    }
+  },
+  "normalization": {
+    "based_on": "User-supplied calibration file",
+    "notes": [
+      "Numpad duplicates were renamed to distinct logical names.",
+      "Assignments were inferred from slot clustering and the user report about conflicts in the numeric keypad.",
+      "Main keyboard assignments were preserved as originally captured.",
+      "This file should be treated as a draft pending validation in the next calibration/editor build."
+    ]
+  }
+}
