@@ -21,3 +21,4 @@ profiles/
 .idea/
 Thumbs.db
 .DS_Store
+meteor_background.json

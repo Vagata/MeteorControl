@@ -1,3 +1,5 @@
 hidapi
 numpy
 PyAudioWPatch
+pystray
+Pillow
