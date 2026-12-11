@@ -1,0 +1,44 @@
+name: Windows baseline CI
+on:
+  push:
+    branches: [main, develop]
+    paths: ['**.py', '**.json', 'requirements*.txt', '.github/workflows/windows-ci.yml']
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Require imported baseline
+        shell: pwsh
+        run: |
+          if (!(Test-Path meteor_control_v013.py)) { throw "Import the original v0.13 source before running CI." }
+      - run: python -m pip install -r requirements.txt
+      - run: python -m compileall -q meteor_control_v013.py meteor_core_v013.py meteor_audio.py tests
+      - run: python -m unittest discover -s tests -v
+  package:
+    if: github.event_name == 'workflow_dispatch'
+    needs: test
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt pyinstaller
+      - run: python -m PyInstaller --noconfirm --clean --onedir --windowed --name MeteorControl --hidden-import pyaudiowpatch --add-data "meteor_layout_es_normalized.json;." meteor_control_v013.py
+      - name: Include external layout beside executable
+        shell: pwsh
+        run: Copy-Item meteor_layout_es_normalized.json dist/MeteorControl/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MeteorControl-v013-Windows-preview
+          path: dist/MeteorControl/
+          if-no-files-found: error
