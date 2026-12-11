@@ -43,4 +43,4 @@ The current application UI uses Spanish labels; project documentation is English
 
 ## Attribution and licensing
 
-Independent community project, not affiliated with Forgeon, PcComponentes or Sino Wealth. InputFX is a protocol research reference: https://github.com/hunterprom/InputFX . See [third-party review](docs/THIRD_PARTY.md). Licensing must be confirmed before distributing the code as open source.
+Independent community project, not affiliated with Forgeon, PcComponentes or Sino Wealth. InputFX served as a protocol research reference; the upstream URL, revision and license remain to be confirmed. See [third-party review](docs/THIRD_PARTY.md). Licensing must be confirmed before distributing the code as open source.
